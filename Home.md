@@ -1,5 +1,8 @@
-Welcome to the pass_manager wiki!
-here you can see how the program looks like
+### # Welcome to the pass_manager wiki!
+### # here you can see how the program looks like
 
-# Home Page
+# HomePage:
+
 ![Home page](https://user-images.githubusercontent.com/29983344/152199878-44330101-d0ae-4266-a07f-d03c806690e2.png)
+
+## The user enters data:
