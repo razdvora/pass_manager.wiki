@@ -1,1 +1,4 @@
 # After ok was pressed:
+![after ok](https://github.com/razdvora/pass_manager/blob/main/after_ok.png)
+
+# If the users didnt enter any data they will get an error msg:
