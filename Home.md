@@ -7,3 +7,5 @@
 
 ## The user enters data:
 ![User](https://github.com/razdvora/pass_manager/blob/main/user_entered_data.png)
+
+# The data is being saved on a "txt" file locally on the pc after pressing the "Add" button:
