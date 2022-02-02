@@ -8,4 +8,5 @@
 ## The user enters data:
 ![User](https://github.com/razdvora/pass_manager/blob/main/user_entered_data.png)
 
-# The data is being saved on a "txt" file locally on the pc after pressing the "Add" button:
+# The data is being saved on a "txt" file locally on the pc after pressing the "Add" button and the user should confirm the data that was entered:
+![data will be saved](https://github.com/razdvora/pass_manager/blob/main/password_gonna_be_saved.png)
